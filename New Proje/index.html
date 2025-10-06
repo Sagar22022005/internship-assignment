@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Resume Builder</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      body {
+        font-family: "Poppins", sans-serif;
+      }
+    </style>
+  </head>
+  <body class="bg-white text-gray-800">
+    <header class="bg-white shadow-md fixed top-0 left-0 w-full z-50">
+      <div
+        class="max-w-7xl mx-auto flex justify-between items-center px-5 py-4"
+      >
+        <div class="flex items-center space-x-2">
+          <img src="companylogo1.png" alt="Logo" class="w-10 h-10" />
+          <div>
+            <h1 class="text-sm font-semibold">COMPANY</h1>
+            <p class="text-xs text-gray-500">business tagline</p>
+          </div>
+        </div>
+
+        <nav class="hidden md:flex items-center space-x-8 text-sm font-medium">
+          <a href="#" class="hover:text-red-500">Home</a>
+          <a href="#" class="hover:text-red-500">About Us</a>
+          <a href="#" class="hover:text-red-500">Our Services</a>
+          <a href="#" class="hover:text-red-500">Pricing</a>
+          <a href="#" class="hover:text-red-500">FAQ</a>
+        </nav>
+
+        <div class="hidden md:block">
+          <a
+            href="#"
+            class="bg-red-500 text-white px-5 py-2 rounded-full text-sm hover:bg-red-600"
+            >Get A Quote</a
+          >
+        </div>
+
+        <button id="menu-btn" class="md:hidden focus:outline-none">
+          <svg
+            id="menu-icon"
+            xmlns="http://www.w3.org/2000/svg"
+            class="w-7 h-7"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M4 6h16M4 12h16M4 18h16"
+            />
+          </svg>
+        </button>
+      </div>
+
+      <div
+        id="mobile-menu"
+        class="hidden bg-pink-100 absolute top-full left-0 w-full shadow-md md:hidden p-6"
+      >
+        <div class="flex justify-between items-center mb-6">
+          <div class="flex items-center space-x-2">
+            <img src="companylogo1.png" alt="Logo" class="w-8 h-8" />
+            <div>
+              <h1 class="text-sm font-semibold">COMPANY</h1>
+              <p class="text-xs text-gray-500">business tagline</p>
+            </div>
+          </div>
+
+          <button id="close-btn" class="focus:outline-none">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="w-7 h-7 text-red-500"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M6 18L18 6M6 6l12 12"
+              />
+            </svg>
+          </button>
+        </div>
+        <nav class="flex flex-col space-y-5 text-sm font-medium">
+          <a href="#" class="flex items-center space-x-3 text-red-500">
+            <img src="image7.png" class="w-5 h-5" alt="Home" />
+            <span>Home</span>
+          </a>
+
+          <a href="#" class="flex items-center space-x-3">
+            <img src="image8.png" class="w-5 h-5" alt="About" />
+            <span>About Us</span>
+          </a>
+
+          <a href="#" class="flex items-center space-x-3">
+            <img src="image9.png" class="w-5 h-5" alt="Services" />
+            <span>Our Services</span>
+          </a>
+
+          <a href="#" class="flex items-center space-x-3">
+            <img src="image10.png" class="w-5 h-5" alt="Pricing" />
+            <span>Pricing</span>
+          </a>
+          <a href="#" class="flex items-center space-x-3">
+            <img src="image11.png" class="w-5 h-5" alt="FAQ" />
+            <span>FAQ</span>
+          </a>
+
+          <a
+            href="#"
+            class="bg-red-500 text-white text-center px-4 py-2 rounded-full mt-6 hover:bg-red-600"
+            >CONTACT US</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <section
+      class="pt-28 pb-16"
+      style="background: linear-gradient(to right, #ffbfca, #ffe4ec)"
+    >
+      <div
+        class="max-w-7xl mx-auto flex flex-col md:flex-row items-center px-6 space-y-8 md:space-y-0 md:space-x-10"
+      >
+        <div class="flex-1">
+          <h1 class="text-4xl md:text-5xl font-bold leading-tight relative">
+            Your Resume <br />
+            <span class="text-red-500 relative inline-block">
+              Deserves A Yes
+              <img
+                src="underline.png"
+                alt="Underline"
+                class="absolute left-0 bottom-0 w-full"
+                style="transform: translateY(10px)"
+              />
+            </span>
+
+            Let’s<br />
+            Make It Happen
+          </h1>
+
+          <p class="text-gray-600 mt-4 text-sm md:text-base leading-relaxed">
+            If your resume isn’t getting responses, it’s time for an upgrade.<br />
+            Get an ATS-optimized resume crafted by HR experts to Help you
+            <br />land more interviews. Our resumes are designed to get your
+            Foot<br />
+            in the door and place your name at the top of the shortlist.
+          </p>
+
+          <div class="flex space-x-4 mt-6">
+            <a
+              href="#"
+              class="bg-white border border-red-500 text-red-500 px-5 py-2 rounded-full text-sm hover:bg-red-50"
+              >Resume Packages</a
+            >
+            <a
+              href="#"
+              class="bg-red-500 text-white px-5 py-2 rounded-full text-sm hover:bg-red-600"
+              >Contact Us</a
+            >
+          </div>
+        </div>
+
+        <div class="flex-1 relative flex justify-center">
+          <img
+            src="image12.png"
+            alt="Background Icon"
+            class="absolute w-80 md:w-96 lg:w-[500px] opacity-30 z-0"
+            style="top: 20%; left: 50%; transform: translateX(-50%)"
+          />
+
+          <img
+            src="image.png"
+            alt="Girl"
+            class="w-full max-w-sm md:max-w-md lg:max-w-lg mx-auto relative z-10"
+          />
+
+          <img
+            src="image2.png"
+            alt="Rating"
+            class="absolute top-72 left-10 md:top-80 md:left-20 w-44 md:w-52 z-20"
+          />
+
+          <img
+            src="image1.png"
+            alt="260+"
+            class="absolute bottom-5 right-6 md:bottom-12 md:right-12 w-36 md:w-44 z-20"
+          />
+        </div>
+      </div>
+    </section>
+
+    <section class="py-16">
+      <div class="text-center mb-10">
+        <span
+          class="bg-pink-100 text-gray-700 text-sm px-4 py-1 rounded-full font-semibold"
+          >What You Get</span
+        >
+        <h2 class="text-2xl md:text-3xl font-bold mt-4">
+          You’re Not Just
+          <span class="text-red-500">Another Applicant</span> And Your<br />
+          Resume Shouldn’t Look Like One
+        </h2>
+      </div>
+
+      <div
+        class="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 px-6"
+      >
+        <div
+          class="bg-white shadow-md rounded-2xl p-6 text-center hover:shadow-lg transition"
+        >
+          <img src="image3.png" alt="Resume" class="mx-auto mb-4 w-16 h-16" />
+          <h3 class="font-semibold mb-2">
+            A Resume Format That Gets You Interviews
+          </h3>
+          <p class="text-sm text-gray-600">
+            Get a professionally written, keyword-optimized resume that lands in
+            recruiter inboxes.
+          </p>
+        </div>
+
+        <div
+          class="bg-white shadow-md rounded-2xl p-6 text-center hover:shadow-lg transition"
+        >
+          <img
+            src="image4.png"
+            alt="Cover Letter"
+            class="mx-auto mb-4 w-16 h-16"
+          />
+          <h3 class="font-semibold mb-2">
+            A Cover Letter Style That Stands Out Strong
+          </h3>
+          <p class="text-sm text-gray-600">
+            Stand out with a cover letter that speaks directly to the role and
+            reflects your strengths.
+          </p>
+        </div>
+
+        <div
+          class="bg-white shadow-md rounded-2xl p-6 text-center hover:shadow-lg transition"
+        >
+          <img src="image5.png" alt="LinkedIn" class="mx-auto mb-4 w-16 h-16" />
+          <h3 class="font-semibold mb-2">
+            A LinkedIn Profile That Works For You
+          </h3>
+          <p class="text-sm text-gray-600">
+            Attract the right eyes, start conversations, and show up in
+            recruiter searches.
+          </p>
+        </div>
+
+        <div
+          class="bg-white shadow-md rounded-2xl p-6 text-center hover:shadow-lg transition"
+        >
+          <img
+            src="image6.png"
+            alt="Interview"
+            class="mx-auto mb-4 w-16 h-16"
+          />
+          <h3 class="font-semibold mb-2">
+            An Interview Strategy That Builds Confidence
+          </h3>
+          <p class="text-sm text-gray-600">
+            Interview preparation with real HR professionals so you speak
+            clearly and confidently.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <script>
+      const menuBtn = document.getElementById("menu-btn");
+      const mobileMenu = document.getElementById("mobile-menu");
+      const closeBtn = document.getElementById("close-btn");
+
+      menuBtn.addEventListener("click", () => {
+        mobileMenu.classList.toggle("hidden");
+      });
+
+      closeBtn.addEventListener("click", () => {
+        mobileMenu.classList.add("hidden");
+      });
+    </script>
+  </body>
+</html>
